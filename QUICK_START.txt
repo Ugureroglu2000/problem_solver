@@ -1,0 +1,21 @@
+PYTHON PROBLEM SOLVING - QUICK START
+
+Run all 28 solutions in week order from the project root:
+
+    python3 run_all.py
+
+Run one solution directly:
+
+    python3 solutions/two_sum.py
+
+Run all Java JUnit tests:
+
+    cd solutionJava
+    mvn test
+
+Solutions are organized in solutions/ and follow the learning order in
+README.md: Fundamentals, Arrays & Hash Maps, Searching & Linked Lists,
+Interview Favorites, then Senior-Level Questions.
+
+Python scripts use no external packages. The Java project uses Maven and JUnit;
+its solutions and tests are kept entirely in solutionJava/.
