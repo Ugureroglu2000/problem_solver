@@ -7,11 +7,13 @@ Project root:
     PROJECT_SUMMARY.md      Short project overview
     INDEX.md                Documentation navigation
     solutionJava/           Java 8 Maven project and all JUnit tests
+    solutionsTypeScript/    TypeScript solutions and Node.js tests
 
 Solutions:
     solutions/              One Python script per listed problem
     solutions/linked_list.py
                             Shared node and conversion helpers
+    solutionsTypeScript/    TypeScript version of every listed problem
 
 Run from the project root:
     python3 run_all.py
@@ -20,3 +22,8 @@ Run from the project root:
 Run Java tests:
     cd solutionJava
     mvn test
+
+Run TypeScript tests:
+    cd solutionsTypeScript
+    npm install
+    npm test

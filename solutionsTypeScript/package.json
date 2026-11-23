@@ -1,0 +1,12 @@
+{
+  "name": "problem-solutions-typescript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

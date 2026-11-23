@@ -13,9 +13,16 @@ Run all Java JUnit tests:
     cd solutionJava
     mvn test
 
-Solutions are organized in solutions/ and follow the learning order in
+Build and test all TypeScript solutions:
+
+    cd solutionsTypeScript
+    npm install
+    npm test
+
+Python solutions are organized in solutions/ and follow the learning order in
 README.md: Fundamentals, Arrays & Hash Maps, Searching & Linked Lists,
 Interview Favorites, then Senior-Level Questions.
 
 Python scripts use no external packages. The Java project uses Maven and JUnit;
-its solutions and tests are kept entirely in solutionJava/.
+its solutions and tests are kept entirely in solutionJava/. TypeScript
+solutions and tests are kept in solutionsTypeScript/.

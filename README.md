@@ -1,6 +1,9 @@
-# Python Problem Solving Project
+# Problem Solving Project
 
-A collection of 28 beginner-to-advanced algorithm solutions in both Python and Java. Python scripts remain in `solutions/`; the Java 8 Maven project, solutions, and JUnit tests are all contained in `solutionJava/`.
+A collection of 28 beginner-to-advanced algorithm solutions in Python,
+TypeScript, and Java. Python scripts are in `solutions/`, TypeScript solutions
+are in `solutionsTypeScript/`, and the Java 8 Maven project and JUnit tests are
+in `solutionJava/`.
 
 ## Run
 
@@ -18,7 +21,35 @@ cd solutionJava
 mvn test
 ```
 
-Each Python solution file can be run individually. In Java, each problem's method, `@Test` cases, and `main` runner are together in a `*Test.java` file under `solutionJava/src/test/java`. See [solutionJava/README.md](solutionJava/README.md) for the Java class map.
+## TypeScript Setup and Tests
+
+Install Node.js 20 or later (npm is included). From the repository root, install
+the TypeScript development dependency once:
+
+```bash
+cd solutionsTypeScript
+npm install
+```
+
+Run every TypeScript test:
+
+```bash
+npm test
+```
+
+To run tests for one problem, build once and pass the test name to Node's test
+runner. For example:
+
+```bash
+npm run build
+node --test --test-name-pattern="Two Sum" test/solutions.test.js
+```
+
+Replace `Two Sum` with a test name such as `Coin Change` or `Binary Search`.
+The complete list of test names is in
+[solutionsTypeScript/README.md](solutionsTypeScript/README.md).
+
+Each Python solution file can be run individually. In Java, each problem's method, `@Test` cases, and `main` runner are together in a `*Test.java` file under `solutionJava/src/test/java`. See [solutionJava/README.md](solutionJava/README.md) for the Java class map and [solutionsTypeScript/README.md](solutionsTypeScript/README.md) for TypeScript setup.
 
 ## Problem Path
 
@@ -60,7 +91,7 @@ Each Python solution file can be run individually. In Java, each problem's metho
 2. Coin Change - `coin_change.py`
 3. Longest Increasing Subsequence - `longest_increasing_subsequence.py`
 
-`linked_list.py` provides a shared node and conversion helpers for the linked-list examples; it is not a separate problem.
+`linked_list.py` provides a shared node and conversion helpers for the Python linked-list examples; it is not a separate problem.
 
 ## Notes
 
